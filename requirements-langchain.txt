@@ -1,0 +1,15 @@
+# requirements-langchain.txt
+# Core app deps
+streamlit==1.37.0
+feedparser==6.0.11
+pandas==2.2.2
+numpy==1.26.4
+python-dotenv==1.0.1
+pydantic==2.8.2
+
+# LangChain stack (aligned on langchain-core~=0.3.15)
+langchain==0.3.3
+langchain-core==0.3.15
+langgraph==0.2.22
+langchain-openai==0.2.0
+langchain-google-genai==2.0.5

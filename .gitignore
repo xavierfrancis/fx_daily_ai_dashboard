@@ -1,0 +1,14 @@
+.venv*
+__pycache__/
+*.pyc
+.DS_Store
+keys/
+.env
+vertex-key.json
+.env
+.venv*
+keys/
+vertex-key.json
+.env
+.venv*
+keys/
